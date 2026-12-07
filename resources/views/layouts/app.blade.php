@@ -87,6 +87,24 @@
                             </a>
                         </li>
 
+                           <!-- Aqui -->
+<!-- Aqui -->
+@auth
+<li class="nav-item">
+    <a class="nav-link" href="{{ route('admin.index') }}">
+        {{ auth()->user()->name }}
+    </a>
+</li>
+
+@if(auth()->user()->rol == 'admin')
+    <li class="nav-item">
+        <a class="nav-link" href="{{ route('admin.dashboard') }}">
+            Dashboard
+        </a>
+    </li>
+@endif
+@endauth
+
                         <!-- CERRAR SESIÓN -->
                         <li class="nav-item">
 

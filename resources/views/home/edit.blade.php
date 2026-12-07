@@ -9,7 +9,7 @@
                 <div class="card-body">
                     Id: {{ auth()->user()->id }}<br>
                     Rol: {{ auth()->user()->rol }}<br>
-                    <form action="" method="post">
+                    <form action="{{ route('home.update') }}" method="post">
                         @method('put')
                         @csrf
                         <div class="row mb-3">
